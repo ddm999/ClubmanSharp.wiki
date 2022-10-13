@@ -4,5 +4,5 @@ ClubmanSharp supported tune list, sorted by expected speed:
   - (only available from Used Car Dealership or for All Golds on B Licence)
 - [[Nissan R33 GT-R V-spec '97|R33]]
   - (only available from Used Car Dealership or as part of Menu Book 35)
-- [[R34 GT-R V-spec II Nur '02|R34]]
+- [[Nissan R34 GT-R V-spec II Nur '02|R34]]
   - (can be purchased from Brand Central)
