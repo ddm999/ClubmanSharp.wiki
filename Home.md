@@ -35,3 +35,5 @@ This tool can be used to hide the emulated controller from all applications exce
   - (only available from Used Car Dealership or as part of Menu Book 35)
 - [[Nissan R34 GT-R V-spec II Nur '02|R34]]: _**not fully supported as of BETA v0.6**_
   - (can be purchased from Brand Central)
+
+## Licensing
