@@ -1,9 +1,14 @@
 ## What's my console's IP address?
-### PS4
-TODO
+Go to Settings -> Network -> View Connection Status.
 
-### PS5
-TODO
+#### PS4:
+![ps4_ip](https://user-images.githubusercontent.com/8524741/196730570-a966a8e4-ba44-49da-968b-729c3d95e28c.png)
+
+#### PS5:
+![ps5_ip](https://user-images.githubusercontent.com/8524741/196730588-11fa2fba-ffbc-40dc-acb5-fd0fc46cc5ad.png)
+
+This might show as "Automatic" if you have no internet connection.<br>
+Ensure you can actually boot the game up, then check again.
 
 ## What does "Current State" mean?
 This is what ClubmanSharp believes to be the current "menu" state of the game.<br>
