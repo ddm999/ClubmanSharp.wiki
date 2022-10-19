@@ -37,3 +37,14 @@ This tool can be used to hide the emulated controller from all applications exce
   - (can be purchased from Brand Central)
 
 ## Licensing
+This project is licensed under the European Union Public License 1.2 (EUPL-1.2).<br>
+This is a copyleft free/open-source software license. (This is not legal advice.)<br>
+Full terms can be found at:<br>
+https://github.com/ddm999/ClubmanSharp/blob/main/LICENSE
+
+This project uses the C# ViGEm bindings available at https://github.com/ViGEm/ViGEm.NET <br>
+These bindings are licensed under the MIT license.<br>
+Full terms can be found at:<br>
+https://github.com/ViGEm/ViGEm.NET/blob/master/LICENSE <br>
+
+All developers of this project are not affiliated with Polyphony Digital or Sony Interactive Entertainment.
