@@ -13,10 +13,10 @@ You must set Pedal Controls to R2/L2, Steering to Left Stick, and Nitrous to R3 
 Automatic gearing assist is required.<br>
 TCS 0, ASM off, Countersteer Assist off, Controller Steering Sensitivity 10 will all help the bot go as fast as possible.
 
-This script does not use pixel checks, so the script cannot inform you when it doesn't achieve a Clean Race Bonus.<br>
-Latency or other issues with your Remote Play setup may cause issues with the script.
+This tool does not use pixel checks, so it cannot inform you when it doesn't achieve a Clean Race Bonus.<br>
+Latency or other issues with your Remote Play setup may cause issues with the tool.
 
-Turn on a password requirement for PlayStation purchases before using any script.<br>
+Turn on a password requirement for PlayStation purchases before using any script or tool.<br>
 You must start Remote Play with no controller connected to your PC.<br>
 It cannot be minimised, but you can move other programs above it.<br>
 Enter your PS4/PS5's local IP address and hit Start while on the Tokyo Clubman+ pre-race menu.
