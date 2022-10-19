@@ -98,16 +98,3 @@ Otherwise, you'll just have to hit Start and hope it doesn't happen again.
 ### Invalid delay of ...
 Type numbers into the delay boxes. :) <br>
 If you're having a genuine issue with being unable to input, it may be due to your locale or keyboard layout?
-
-## What license is ClubmanSharp available under?
-This project is licensed under the European Union Public License 1.2 (EUPL-1.2).<br>
-This is a copyleft free/open-source software license. (This is not legal advice.)<br>
-Full terms can be found at:<br>
-https://github.com/ddm999/ClubmanSharp/blob/main/LICENSE
-
-This project uses the C# ViGEm bindings available at https://github.com/ViGEm/ViGEm.NET <br>
-These bindings are licensed under the MIT license.<br>
-Full terms can be found at:<br>
-https://github.com/ViGEm/ViGEm.NET/blob/master/LICENSE <br>
-
-All developers of this project are not affiliated with Polyphony Digital or Sony Interactive Entertainment.
