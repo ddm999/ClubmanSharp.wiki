@@ -25,7 +25,7 @@ You may want to use the latest HidHide release:<br>
 https://github.com/ViGEm/HidHide/releases<br>
 This tool can be used to hide the emulated controller from all applications except PS Remote Play.
 
-For additional information, see the [[FAQ]].
+[[For additional information, see the FAQ.|FAQ]]
 
 ## Supported tunes, sorted by expected speed
 - [[Mitsubishi GTO Twin Turbo '91|GTO]]: (1:17/1:18 average laptime)
