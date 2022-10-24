@@ -2,7 +2,13 @@
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
 Using the GT7 SimInterface found & documented by [Nenkai](https://github.com/Nenkai)<br>
 Based on Clubman+ by igoticecream<br>
-Special thanks to the PSNProfiles GT7 and GT Modding Community discord servers
+Special thanks to the PSNProfiles GT7 and GT Modding Community discord servers<br>
+
+As well as all beta testers, including:<br>
+• Madonna Faith<br>
+• TheScythed<br>
+• likes2stare<br>
+• BraveBear<br>
 
 ## Usage guide
 
