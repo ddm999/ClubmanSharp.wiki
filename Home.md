@@ -37,6 +37,8 @@ This tool can be used to hide the emulated controller from all applications exce
 ## Supported tunes
 - [[Mitsubishi GTO Twin Turbo '91|GTO]]:
   - (only available from Used Car Dealership or rewarded from all Golds on B Licence)
+- [[Subaru WRX STI Type S '14|WRX]]:
+  - (available from Brand Central)
 
 ## Licensing
 This project is licensed under the European Union Public License 1.2 (EUPL-1.2).<br>
