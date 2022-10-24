@@ -62,6 +62,9 @@ Alternatively, it may be that some inputs were dropped by PS Remote Play.<br>
 Improving your network stability by switching to a wired connection may help.<br>
 **If using the default delays, you'll just have to hit Start and hope it doesn't happen again.**
 
+If GT7 has been open for a long time (more than 20 hours), it can start to lag significantly.<br>
+Close and reopen the game to fix the lag (which will cause issues with ClubmanSharp).
+
 ## Invalid delay of ...
 **Type only numbers into the delay boxes. :)** <br>
 If you're having a genuine issue with being unable to input, it may be due to your locale or keyboard layout?
