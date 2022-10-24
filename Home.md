@@ -19,7 +19,7 @@ Latency or other issues with your Remote Play setup may cause issues.
 
 **Turn on a password requirement for PlayStation purchases** before using any script or tool.<br>
 You must start Remote Play with no controller connected to your PC.<br>
-**You can minimise it** as of the current version.<br>
+**You can minimise Remote Play** as of the current version.<br>
 Enter your PS4/PS5's local IP address and hit Start while on the Tokyo Clubman+ pre-race menu.
 
 **It is recommended to use HidHide** to prevent the emulated controller interacting with the desktop:<br>
