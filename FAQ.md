@@ -40,6 +40,12 @@ As such, this value is:<br>
 `(1st Place race reward + (Clean Race Bonus × estimated Clean Race Bonus success chance)) × races completed`<br>
 `(70,000 Cr + (35,000 Cr × 94%)) × races completed`
 
+# I keep losing the Clean Race Bonus!
+
+First, try rerolling your AI grid by exiting the event and reentering.<br>
+If you've done that multiple times and you keep getting bad AI, you can reduce the Max Throttle setting to artificially slow the bot down so that it doesn't lap the AI near the end of the race.<br>
+I recommend using a value of 250.
+
 # I got an error!
 ## Failed to start Simulator Interface client ... Could not parse IP Address.
 **Make sure you've entered your PlayStation's IP address correctly.**<br>
