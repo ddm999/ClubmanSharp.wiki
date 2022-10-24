@@ -6,7 +6,7 @@ Special thanks to the PSNProfiles GT7 and GT Modding Community discord servers
 
 ## Usage guide
 
-ClubmanSharp requires [the latest ViGEmBus, available here.](https://github.com/ViGEm/ViGEmBus/releases)
+**ClubmanSharp requires [the latest ViGEmBus, available here.](https://github.com/ViGEm/ViGEmBus/releases)**
 
 Performance cannot be guaranteed with unsupported tunes.<br>
 Verify you've got everything in the tune correct if you are above the PP limit, or are getting very slow laptimes.
