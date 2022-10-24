@@ -26,7 +26,7 @@ Enter your PS4/PS5's local IP address and hit Start while on the Tokyo Clubman+ 
 https://github.com/ViGEm/HidHide/releases<br>
 This tool can be used to hide the emulated controller from all applications except PS Remote Play.
 
-**[[For additional information, see the FAQ.|FAQ]]**
+**[[For additional information or if an error occurs while the bot is running, see the FAQ.|FAQ]]**
 
 ## Supported tunes
 - [[Mitsubishi GTO Twin Turbo '91|GTO]]:
