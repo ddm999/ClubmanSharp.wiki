@@ -30,7 +30,9 @@ This tool can be used to hide the emulated controller from all applications exce
 
 **After GT7 has been open for more than 1 day, you may experience issues due to game lag. Close and reopen the game to solve this.**
 
-**[[For additional information or if an error occurs while the bot is running, see the FAQ.|FAQ]]**
+**[[For additional information, see the FAQ.|FAQ]]**
+
+**[[If an error occurs while running, you can get details on what to do here.|Resolving-Errors]]**
 
 ## Supported tunes
 - [[Mitsubishi GTO Twin Turbo '91|GTO]]:
