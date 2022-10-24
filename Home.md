@@ -26,6 +26,8 @@ Enter your PS4/PS5's local IP address and hit Start while on the Tokyo Clubman+ 
 https://github.com/ViGEm/HidHide/releases<br>
 This tool can be used to hide the emulated controller from all applications except PS Remote Play.
 
+**After GT7 has been open for more than 1 day, you may experience issues due to game lag. Close and reopen the game to solve this.**
+
 **[[For additional information or if an error occurs while the bot is running, see the FAQ.|FAQ]]**
 
 ## Supported tunes
