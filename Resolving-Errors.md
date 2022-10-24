@@ -22,8 +22,7 @@ Make sure you've only got one instance of ClubmanSharp open.<br>
 If the tool showed an error pop-up recently, you may need to restart it.
 
 ## Failed to start ViGEm client ... VigemBusVersionMismatchException was thrown.
-**You're using an out-of-date version of ClubmanSharp.**<br>
-Update to the latest version of the tool.
+If you're on the latest version of ClubmanSharp, either install the previous version of ViGEm _or_ wait patiently for a new ClubmanSharp release.
 
 ## Error during Simulator Interface client update ... Simulator Interface already started.
 **Wait a few seconds, then try again.**<br>
