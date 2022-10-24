@@ -14,7 +14,9 @@ Other controls don't matter.<br>
 Automatic gearing assist is required.<br>
 TCS 0, ASM off, Countersteer Assist off, Controller Steering Sensitivity 10 will all help the bot go as fast as possible.
 
-This tool does not use pixel checks, so it cannot inform you when it doesn't achieve a Clean Race Bonus.<br>
+Some sets of AI may be too slow or too fast, leading to the bot losing the Clean Race Bonus due to a heavy side-on-side car impact.<br>
+If you notice this happening, leave the event and reenter to re-roll the AI grid.<br>
+As this tool does not use pixel checks, it cannot inform you when it doesn't achieve a Clean Race Bonus.<br>
 Latency or other issues with your Remote Play setup may cause issues.
 
 **Turn on a password requirement for PlayStation purchases** before using any script or tool.<br>
