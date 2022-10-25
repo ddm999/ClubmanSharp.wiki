@@ -43,7 +43,7 @@ This tool can be used to hide the emulated controller from all applications exce
 **[[If an error occurs while running, you can get details on what to do by clicking here.|Resolving-Errors]]**
 
 ## Supported tunes
-You must use the specific parts and tuning setup listed!<br>
+Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
 - [[Mitsubishi GTO Twin Turbo '91|GTO]]:
   - (only available from Used Car Dealership or rewarded from all Golds on B Licence)
