@@ -55,7 +55,7 @@ To use HidHide, open the HidHide Configuration Client (search for it in the star
 
 ![image](https://user-images.githubusercontent.com/8524741/197685408-159b42e6-0de3-4fb8-8739-1ae5c27b4033.png)
 
-First, add RemotePlay.exe from whereever you installed it to the Applications list by clicking the + button in the bottom right.
+First, add RemotePlay.exe from whereever it's installed (usually "Program Files (x86)\Sony\PS Remote Play") to the Applications list by clicking the + button in the bottom right.
 
 ![image](https://user-images.githubusercontent.com/8524741/197685525-273f01b2-c75a-4a18-939c-83183fb995db.png)
 
