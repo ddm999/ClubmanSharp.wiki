@@ -47,6 +47,10 @@ Improving your network stability by switching to a wired connection may help.<br
 **Otherwise, you'll just have to hit Start and hope it doesn't happen again.**
 
 ## Couldn't determine game state. Open the pre-race menu before starting.
+**Check that you've allowed ClubmanSharp.exe access through your firewall.**<br>
+You can find the Windows Firewall settings by searching "Windows Firewall" in the Start menu and clicking on "Allow an app through Windows Firewall".<br>
+Click "Change settings", then scroll to "clubmansharp.exe" and tick all the boxes next to it.
+
 **Hit Start only when you're in the Tokyo Clubman Cup Plus pre-race menu.**<br>
 The cursor can be on any option.<br>
 ClubmanSharp may work when starting on other screens, but this is not recommended.
