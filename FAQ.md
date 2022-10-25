@@ -45,3 +45,20 @@ As such, this value is:<br>
 First, try rerolling your AI grid by exiting the event and reentering.<br>
 If you've done that multiple times and you keep getting bad AI, you can reduce the Max Throttle setting to artificially slow the bot down so that it doesn't lap the AI near the end of the race.<br>
 I recommend using a value of 250.
+
+# What's the point of HidHide / my mouse is moving around! Help!
+
+[**HidHide**](https://github.com/ViGEm/HidHide/releases) is a tool that can only show controller inputs to specific applications.<br>
+This allows you to only provide Remote Play with access to the virtual controller.
+
+To use HidHide, open the HidHide Configuration Client (search for it in the start menu).
+
+![image](https://user-images.githubusercontent.com/8524741/197685408-159b42e6-0de3-4fb8-8739-1ae5c27b4033.png)
+
+First, add RemotePlay.exe from whereever you installed it to the Applications list by clicking the + button in the bottom right.
+
+![image](https://user-images.githubusercontent.com/8524741/197685525-273f01b2-c75a-4a18-939c-83183fb995db.png)
+
+Then, in the Devices tab, tick the "HID-compliant game controller" option while ClubmanSharp is active.<br>
+Finally, click "Enable device hiding" in the bottom right.<br>
+Now ClubmanSharp only has access to Remote Play, and can't interact with anything else!
