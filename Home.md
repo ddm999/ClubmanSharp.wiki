@@ -45,9 +45,9 @@ This tool can be used to hide the emulated controller from all applications exce
 ## Supported tunes
 Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
-- [[Mitsubishi GTO Twin Turbo '91|GTO]]:
+- [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected laps 1m14s to 1m21s):
   - (only available from Used Car Dealership or rewarded from all Golds on B Licence)
-- [[Subaru WRX STI Type S '14|WRX]]:
+- [[Subaru WRX STI Type S '14|WRX]] (expected laps 1m16s to 1m24s):
   - (available from Brand Central)
 
 ## Licensing
