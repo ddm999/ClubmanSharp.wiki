@@ -12,7 +12,7 @@ As well as all beta testers, including:<br>
 
 ## Usage guide
 
-**ClubmanSharp requires [the latest ViGEmBus, available here.](https://github.com/ViGEm/ViGEmBus/releases)**
+**ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/ViGEm/ViGEmBus/releases)**
 
 Performance cannot be guaranteed with unsupported tunes.<br>
 Verify you've got everything in the tune correct if you are above the PP limit, or are getting very slow laptimes.
@@ -38,11 +38,13 @@ This tool can be used to hide the emulated controller from all applications exce
 
 **After GT7 has been open for more than 1 day, you may experience issues due to game lag. Close and reopen the game to solve this.**
 
-**[[For additional information, see the FAQ.|FAQ]]**
+**[[For additional information, click here to see the FAQ.|FAQ]]**
 
-**[[If an error occurs while running, you can get details on what to do here.|Resolving-Errors]]**
+**[[If an error occurs while running, you can get details on what to do by clicking here.|Resolving-Errors]]**
 
 ## Supported tunes
+You must use the specific parts and tuning setup listed!<br>
+Click on the car's name to view the setup required.
 - [[Mitsubishi GTO Twin Turbo '91|GTO]]:
   - (only available from Used Car Dealership or rewarded from all Golds on B Licence)
 - [[Subaru WRX STI Type S '14|WRX]]:
