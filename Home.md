@@ -50,6 +50,10 @@ Click on the car's name to view the setup required.
 - [[Subaru WRX STI Type S '14|WRX]] (expected laps 1m16s to 1m24s):
   - (available from Brand Central)
 
+## Upcoming feature roadmap
+
+[See upcoming milestones here.](https://github.com/ddm999/ClubmanSharp/milestones?direction=asc&sort=due_date&state=open)
+
 ## Licensing
 This project is licensed under the European Union Public License 1.2 (EUPL-1.2).<br>
 This is a copyleft free/open-source software license. (This is not legal advice.)<br>
