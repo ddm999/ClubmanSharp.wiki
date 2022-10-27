@@ -51,6 +51,10 @@ Improving your network stability by switching to a wired connection may help.<br
 You can find the Windows Firewall settings by searching "Windows Firewall" in the Start menu and clicking on "Allow an app through Windows Firewall".<br>
 Click "Change settings", then scroll to "clubmansharp.exe" and tick all the boxes next to it.
 
+Also make sure you've entered the correct IP address for your PS4/PS5.<br>
+If you're on a restrictive network such as a university campus, the connection may be being blocked.<br>
+You can either try a mobile hotspot (though be aware of data usage) or internet connection sharing through your PC.
+
 **Hit Start only when you're in the Tokyo Clubman Cup Plus pre-race menu.**<br>
 The cursor can be on any option.<br>
 ClubmanSharp may work when starting on other screens, but this is not recommended.
