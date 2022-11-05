@@ -14,6 +14,8 @@ As well as all beta testers, including:<br>
 
 **ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/ViGEm/ViGEmBus/releases)**
 
+ClubmanSharp uses the Tokyo Expressway Clubman Cup **Plus** event, _not_ the Japanese Clubman Cup 550 event.<br>
+
 Performance cannot be guaranteed with unsupported tunes.<br>
 Verify you've got everything in the tune correct if you are above the PP limit, or are getting very slow laptimes.
 
