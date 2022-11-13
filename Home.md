@@ -19,6 +19,9 @@ ClubmanSharp uses the Tokyo Expressway Clubman Cup **Plus** event, _not_ the Jap
 Performance cannot be guaranteed with unsupported tunes.<br>
 Verify you've got everything in the tune correct if you are above the PP limit, or are getting very slow laptimes.
 
+Your PlayStation needs to be set such that X (Cross) = Confirm, not O (Circle).<br>
+This is the default in western countries, but may require changing for JP/Asia PS4 users.
+
 You must set Pedal Controls to R2/L2, Steering to Left Stick, and Nitrous to R3 button.<br>
 Other controls don't matter.<br>
 Automatic gearing assist is required.<br>
