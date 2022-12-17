@@ -46,7 +46,7 @@ Something's gone wrong with the connection to your PlayStation and some received
 Improving your network stability by switching to a wired connection may help.<br>
 **Otherwise, you'll just have to hit Start and hope it doesn't happen again.**
 
-## Couldn't determine game state. Open the pre-race menu before starting.
+## No packet received.
 **Check that you've allowed ClubmanSharp.exe access through your firewall.**<br>
 You can find the Windows Firewall settings by searching "Windows Firewall" in the Start menu and clicking on "Allow an app through Windows Firewall".<br>
 Click "Change settings", then scroll to "clubmansharp.exe" and tick all the boxes next to it.
@@ -55,6 +55,7 @@ Also make sure you've entered the correct IP address for your PS4/PS5.<br>
 If you're on a restrictive network such as a university campus, the connection may be being blocked.<br>
 You can either try a mobile hotspot (though be aware of data usage) or internet connection sharing through your PC.
 
+## Couldn't determine game state. Open the pre-race menu before starting.
 **Hit Start only when you're in the Tokyo Clubman Cup Plus pre-race menu.**<br>
 The cursor can be on any option.<br>
 ClubmanSharp may work when starting on other screens, but this is not recommended.
