@@ -24,6 +24,11 @@ If the tool showed an error pop-up recently, you may need to restart it.
 ## Failed to start ViGEm client ... VigemBusVersionMismatchException was thrown.
 If you're on the latest version of ClubmanSharp, either install the previous version of ViGEm _or_ wait patiently for a new ClubmanSharp release.
 
+## Error during Simulator Interface client update ... An existing connection was forcibly closed by the remote host.
+**Verify your Playstation's IP address.**<br>
+If you've not had this error before, your Playstation's IP address may have changed since you last used ClubmanSharp.<br>
+At the top of the FAQ is a guide to finding it, if you don't know how to find it.
+
 ## Error during Simulator Interface client update ... Simulator Interface already started.
 **Wait a few seconds, then try again.**<br>
 If the tool showed an error pop-up recently, you may need to restart it.
