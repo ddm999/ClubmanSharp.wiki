@@ -19,8 +19,8 @@ ClubmanSharp uses the Tokyo Expressway Clubman Cup **Plus** event, _not_ the Jap
 Performance cannot be guaranteed with unsupported tunes.<br>
 Verify you've got everything in the tune correct if you are above the PP limit, or are getting very slow laptimes.
 
-Your PlayStation needs to be set such that X (Cross) = Confirm, not O (Circle).<br>
-This is the default in western countries, but may require changing for JP/Asia PS4 users.
+**New in 1.1.0**: You can now set your confirm button to be Cross (X) or Circle (O) in the app natively without changing PS4 settings.
+Asia region PS4 systems use Circle (O) by default to navigate menus. The confirm button can be changed from Cross (X) to Circle (O) via the Settings tab inside the ClubmanSharp window.
 
 You must set Pedal Controls to R2/L2, Steering to Left Stick, and Nitrous to R3 button.<br>
 Other controls don't matter.<br>
