@@ -1,6 +1,6 @@
 ## Failed to start Simulator Interface client ... Could not parse IP Address.
 **Make sure you've entered your PlayStation's IP address correctly.**<br>
-At the top of the FAQ is a guide to finding it, if you don't know what it is.<br>
+At the top of the [FAQ](https://github.com/ddm999/ClubmanSharp/wiki/FAQ) is a guide to finding it, if you don't know what it is.<br>
 If you've somehow deleted the IP entirely and don't know which box this is: it's the one to the left of the Start button!
 
 ## Failed to start Simulator Interface client ... Expected packet size to be 0x128.
@@ -27,7 +27,7 @@ If you're on the latest version of ClubmanSharp, either install the previous ver
 ## Error during Simulator Interface client update ... An existing connection was forcibly closed by the remote host.
 **Verify your Playstation's IP address.**<br>
 If you've not had this error before, your Playstation's IP address may have changed since you last used ClubmanSharp.<br>
-At the top of the FAQ is a guide to finding it, if you don't know how to find it.
+At the top of the [FAQ](https://github.com/ddm999/ClubmanSharp/wiki/FAQ) is a guide to finding it, if you don't know how to find it.
 
 ## Error during Simulator Interface client update ... Simulator Interface already started.
 **Wait a few seconds, then try again.**<br>
