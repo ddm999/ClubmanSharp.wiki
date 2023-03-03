@@ -38,7 +38,7 @@ However, most of the time, this sequence should resolve the situation.
 As it does not use pixel checks, ClubmanSharp has no way of knowing if it acquired a Clean Race Bonus.<br>
 As such, this value is:<br>
 `(1st Place race reward + (Clean Race Bonus × estimated Clean Race Bonus success chance)) × races completed`<br>
-`(70,000 Cr + (35,000 Cr × 94%)) × races completed`
+`(70,000 Cr + (35,000 Cr × 98%)) × races completed`
 
 # I keep losing the Clean Race Bonus!
 
