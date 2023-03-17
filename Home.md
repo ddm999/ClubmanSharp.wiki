@@ -10,6 +10,16 @@ As well as all beta testers, including:<br>
 • likes2stare<br>
 • BraveBear<br>
 
+## Update for Remote Play v6.0
+**Remote Play v6.0 currently does not work with ViGEmBus**, the virtual controller system that ClubmanSharp uses.<br>
+ClubmanSharp v1.1.1+ has a built-in system to find and replace the executable with a patched v5.5 executable: this will **look exactly the same as v6.0** (all version numbers are patched) but will correctly work with ClubmanSharp.
+
+Be sure to actually read all the information that the program gives to you.<br>
+If the overwrite fails, there will be a RemotePlay.exe in ClubmanSharp's folder.<br>
+You can move this over the top of your Remote Play install (by default, this is "C:\Program Files (x86)\Sony\PS Remote Play") to manually install the patched version.
+
+Alternatively, you can install Remote Play v5.5 and patch it yourself.
+
 ## Usage guide
 
 **ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/ViGEm/ViGEmBus/releases)**
