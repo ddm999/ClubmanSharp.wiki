@@ -18,7 +18,9 @@ Be sure to actually read all the information that the program gives to you.<br>
 If the overwrite fails, there will be a RemotePlay.exe in ClubmanSharp's folder.<br>
 You can move this over the top of your Remote Play install (by default, this is "C:\Program Files (x86)\Sony\PS Remote Play") to manually install the patched version.
 
-Alternatively, you can install Remote Play v5.5 and patch it yourself.
+Alternatively, you can install Remote Play v5.5 and patch it yourself.  5.5 Installer and Patcher linked below.:
+[Installer](https://cdn.discordapp.com/attachments/1003642204960596069/1086311244643975339/remote-play-5.5.0.08250-installer.exe)
+[Patcher](https://github.com/xeropresence/remoteplay-version-patcher/releases)
 
 ## Usage guide
 
