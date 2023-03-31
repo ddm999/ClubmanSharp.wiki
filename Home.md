@@ -12,7 +12,8 @@ As well as all beta testers, including:<br>
 
 ## Update for GT7 Version 1.31+
 All tunes listed here are now up to date and working.<br>
-Due to suspension changes, collisions with walls slow the cars down much more than previously. This causes turn attempts to be exaggerated.  All tunes will NOT use the steering angle adapter kit.  It is not recommended to use or keep Steering Angle Kits installed.
+Due to suspension changes, collisions with walls slow the cars down much more than previously. This causes turn attempts to be exaggerated.  All tunes will NOT use the steering angle adapter kit.  It is not recommended to use or keep Steering Angle Kits installed.<br>
+The WRX and GTO are more or less equal in speed. The GTO is being kept around as it is a free gift car. The latest Lancer Evolution IV (4) GSR '96 tune is the fastest tune available.
 
 ## Update for Remote Play v6.0
 **Remote Play v6.0 currently does not work with ViGEmBus**, the virtual controller system that ClubmanSharp uses.<br>
