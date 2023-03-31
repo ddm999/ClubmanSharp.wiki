@@ -27,7 +27,7 @@
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
-- 340 Rear Downforce
+- 339 Rear Downforce
 - Full Control Computer
   - 100% Output
 - 159kg Ballast w/ 41 Positioning
@@ -40,7 +40,6 @@
 - Racing Air Filter
 - **Sports** Muffler
 - Racing Exhaust Manifold
-- Steering Angle Adapter
 - **Normal** Clutch & Flywheel
 - Bore Up
 - Stroke Up
