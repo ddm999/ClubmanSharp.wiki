@@ -37,6 +37,7 @@
 - High RPM Turbocharger
 - Anti-Lag System
   - Strong
+- Racing Intercooler
 - Racing Air Filter
 - **Sports** Muffler
 - Racing Exhaust Manifold
