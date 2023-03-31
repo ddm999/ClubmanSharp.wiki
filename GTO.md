@@ -1,10 +1,10 @@
 ## Required GT Auto parts
-![GTO-GTAuto1](https://user-images.githubusercontent.com/2118535/197212042-799975d9-d025-4c5d-807f-e8706f470a6c.png)
-![GTO-GTAuto2](https://user-images.githubusercontent.com/2118535/197212049-37ab66a1-6080-4de4-a87a-5a2a90dda1f3.png)
-![GTO-GTAuto3](https://user-images.githubusercontent.com/2118535/197212052-8b6f1b8e-39a4-4059-8482-02b8627acb82.png)
-![GTO-GTAuto4](https://user-images.githubusercontent.com/2118535/197212053-9f71f2bc-5606-4511-ab49-11dd3b608642.png)
-![GTO-GTAuto5](https://user-images.githubusercontent.com/2118535/197212054-23fbd692-bdc5-4c8a-8307-c0e2feee1616.png)
-![GTO-GTAuto6](https://user-images.githubusercontent.com/2118535/197212057-28ed5e84-aac6-4339-a5cc-ee1d83bfcbc5.png)
+![GTO-GTAuto1](https://user-images.githubusercontent.com/2118535/229013807-200b636a-e79d-4c2e-8e34-f681714fd52f.png)
+![GTO-GTAuto2](https://user-images.githubusercontent.com/2118535/229013808-840e4e4b-a638-4ddd-86cf-53f411694e46.png)
+![GTO-GTAuto3](https://user-images.githubusercontent.com/2118535/229013810-d9d4af29-acd7-4275-b8a5-9c88ee06358c.png)
+![GTO-GTAuto4](https://user-images.githubusercontent.com/2118535/229013812-91f352be-059d-4ae1-a731-605bdfe34685.png)
+![GTO-GTAuto5](https://user-images.githubusercontent.com/2118535/229013816-abc37570-a6c5-42dd-99ec-9510e5976495.png)
+![GTO-GTAuto6](https://user-images.githubusercontent.com/2118535/229013819-a7c873e2-5040-453b-a8b1-1a602be2fd10.png)
 
 
 - **Standard** Rim Size
@@ -17,11 +17,12 @@
 - Any Roll Cage
 
 ## Tuning options
-![GTO-TuningPage1](https://user-images.githubusercontent.com/2118535/197212355-cdb13b89-83bc-4ca2-9267-f1c5b8d15a32.png)
-![GTO-TuningPage2](https://user-images.githubusercontent.com/2118535/197212359-75d78343-ce25-4fff-97a0-a80533436fa5.png)
+![GTO-TuningPage1](https://user-images.githubusercontent.com/2118535/229014416-faf06943-3ffc-4c8b-94d3-fa17213f8716.png)
+![GTO-TuningPage2](https://user-images.githubusercontent.com/2118535/229014418-7f1e567a-b286-4f1e-a49c-226db7aeed78.png)
+
 
 - Sports: Hard front tyres
-- Sports: Soft rear tyres
+- Sports: Hard rear tyres
 - Normal Suspension
 - Fully Customisable LSD
   - Default settings
@@ -30,19 +31,19 @@
 - 0 Front Downforce
 - 200 Rear Downforce
 - Full Control Computer
-  - 100% Output
-- 181kg Ballast w/ -50 Positioning
+  - 90% Output
+- 199kg Ballast w/ 12 Positioning
 - Close-Ratio: Low Transmission
 - Nitrous
   - 100% Output
 - High RPM Turbocharger
 - Anti-Lag System
   - Strong
+- **Sports** Intercooler (High Capacity Intercooler)
 - Racing Air Filter
 - Racing Muffler
 - Racing Exhaust Manifold
-- Steering Angle Adapter
-- Racing Clutch & Flywheel
+- **Normal** Clutch & Flywheel
 - Bore Up
 - Stroke Up
 - Engine Balance Tuning
@@ -51,6 +52,7 @@
 - Racing Crank Shaft
 - Weight Reduction Stage 1
 - Weight Reduction Stage 2
+- Weight Reduction Stage 3
 - Increased Body Rigidity
 
 ## Assist settings
