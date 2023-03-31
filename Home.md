@@ -10,6 +10,9 @@ As well as all beta testers, including:<br>
 • likes2stare<br>
 • BraveBear<br>
 
+## Update for GT7 Version 1.31+
+Due to suspension changes, collisions with walls slow the cars down much more than previously. This causes turn attempts to be exaggerated.  All tunes will NOT use the steering angle adapter kit.  It is not recommended to use or keep Steering Angle Kits installed.
+
 ## Update for Remote Play v6.0
 **Remote Play v6.0 currently does not work with ViGEmBus**, the virtual controller system that ClubmanSharp uses.<br>
 ClubmanSharp v1.1.1+ has a built-in system to find and replace the executable with a patched v5.5 executable: this will **look exactly the same as v6.0** (all version numbers are patched) but will correctly work with ClubmanSharp.
@@ -62,7 +65,9 @@ This tool can be used to hide the emulated controller from all applications exce
 ## Supported tunes
 Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
-- [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected laps 1m14s to 1m21s):
+- [[Lancer Evolution IV GSR '96|Evo-IV-'96]] (expected laps 1m14s to 1m21s)
+  - (only available from Used Car Dealership)
+- [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected laps 1m16s to 1m24s):
   - (only available from Used Car Dealership or rewarded from all Golds on B Licence)
 - [[Subaru WRX STI Type S '14|WRX]] (expected laps 1m16s to 1m24s):
   - (available from Brand Central)
