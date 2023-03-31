@@ -1,10 +1,10 @@
 ## Required GT Auto parts
-![EvoIV-GTAuto1](https://user-images.githubusercontent.com/2118535/229015030-5369f59a-e543-46ae-a5e1-dc747a75395b.png)
-![EvoIV-GTAuto2](https://user-images.githubusercontent.com/2118535/229015034-e9278f5c-3893-41f9-aac3-4d149c720024.png)
-![EvoIV-GTAuto3](https://user-images.githubusercontent.com/2118535/229015036-1bf52a78-686c-4f57-a155-46076fea4dbe.png)
-![EvoIV-GTAuto4](https://user-images.githubusercontent.com/2118535/229015038-fa8b871e-2d87-4fb3-b0bb-0fb3e85c1f69.png)
-![EvoIV-GTAuto5](https://user-images.githubusercontent.com/2118535/229015039-393f198d-cd3a-4281-b4bf-45f1a4a87e33.png)
-![EvoIV-GTAuto6](https://user-images.githubusercontent.com/2118535/229015042-de92f90b-3df0-48be-ad0f-6781bf83c4aa.png)
+![EvoIV-GTAuto1](https://user-images.githubusercontent.com/2118535/229018662-d1cb27e3-d8c4-4e14-b714-9bed70a48936.png)
+![EvoIV-GTAuto2](https://user-images.githubusercontent.com/2118535/229018663-28e5c9f2-d912-4816-9efc-43aaf51be894.png)
+![EvoIV-GTAuto3](https://user-images.githubusercontent.com/2118535/229018666-92a39634-a7a0-4f7a-855b-5965eb6cbe00.png)
+![EvoIV-GTAuto4](https://user-images.githubusercontent.com/2118535/229018667-86d80fed-9904-452d-a715-d4d1f013cb95.png)
+![EvoIV-GTAuto5](https://user-images.githubusercontent.com/2118535/229018669-c84cef3b-50c0-4ddc-a488-e8f7c833f1c5.png)
+![EvoIV-GTAuto6](https://user-images.githubusercontent.com/2118535/229018670-158efe34-dd8f-4cbb-858a-387dda5c5a66.png)
 
 
 - Standard Rim Size
@@ -17,8 +17,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![EvoIV-TuningPage1](https://user-images.githubusercontent.com/2118535/229015213-96c15ff2-5f96-4ed5-9d02-b65c5015f1e4.png)
-![EvoIV-TuningPage2](https://user-images.githubusercontent.com/2118535/229015216-e952d0ee-566b-41d1-9d4b-4f50a3808034.png)
+![EvoIV-TuningPage1](https://user-images.githubusercontent.com/2118535/229018696-840814cd-efaa-4c15-80f6-d68580d11610.png)
+![EvoIV-TuningPage2](https://user-images.githubusercontent.com/2118535/229018698-590e29dc-89b0-4ea6-8f55-f6f77b3b9993.png)
 
 
 - Sports: Hard front tyres
