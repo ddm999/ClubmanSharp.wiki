@@ -1,8 +1,5 @@
 ## Required GT Auto parts
 ![EvoIV-GTAuto1](https://user-images.githubusercontent.com/2118535/229018662-d1cb27e3-d8c4-4e14-b714-9bed70a48936.png)
-![EvoIV-GTAuto2](https://user-images.githubusercontent.com/2118535/229018663-28e5c9f2-d912-4816-9efc-43aaf51be894.png)
-![EvoIV-GTAuto3](https://user-images.githubusercontent.com/2118535/229018666-92a39634-a7a0-4f7a-855b-5965eb6cbe00.png)
-![EvoIV-GTAuto4](https://user-images.githubusercontent.com/2118535/229018667-86d80fed-9904-452d-a715-d4d1f013cb95.png)
 ![EvoIV-GTAuto5](https://user-images.githubusercontent.com/2118535/229018669-c84cef3b-50c0-4ddc-a488-e8f7c833f1c5.png)
 ![EvoIV-GTAuto6](https://user-images.githubusercontent.com/2118535/229018670-158efe34-dd8f-4cbb-858a-387dda5c5a66.png)
 
@@ -10,9 +7,9 @@
 - Standard Rim Size
 - Wide Offset
 - No Widebody
-- Custom Front Type B
-- Custom Side Type A
-- Standard OR Custom Rear Type A 
+- Custom Front _doesn't matter_
+- Custom Side _doesn't matter_
+- Custom Rear _doesn't matter_
 - Custom Wing Set
 - Any Roll Cage
 
