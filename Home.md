@@ -10,9 +10,10 @@ As well as all beta testers, including:<br>
 • likes2stare<br>
 • BraveBear<br>
 
-## Update for GT7 Version 1.31+
+## Update for GT7 Version 1.32+
 All tunes listed here are now up to date and working.<br>
 Due to suspension changes, collisions with walls slow the cars down much more than previously. This causes turn attempts to be exaggerated.  All tunes will NOT use the steering angle adapter kit.  It is not recommended to use or keep Steering Angle Kits installed.<br>
+WRX Tune updated for 1.32+. It was the only car to have its PP affected by the steering wheel fix.
 
 ## Update for Remote Play v6.0
 **Remote Play v6.0 currently does not work with ViGEmBus**, the virtual controller system that ClubmanSharp uses.<br>
