@@ -1,10 +1,10 @@
 ## Required GT Auto parts
-![WRX-GTAuto1](https://user-images.githubusercontent.com/2118535/229013369-09f1ebb1-a65d-40cb-b431-aae7b3678596.png)
-![WRX-GTAuto2](https://user-images.githubusercontent.com/2118535/229013372-08af9c48-b879-4cc0-945e-8d89b905f45e.png)
-![WRX-GTAuto3](https://user-images.githubusercontent.com/2118535/229013373-b8dba654-9ddf-4867-853c-e0ef64d60a7b.png)
-![WRX-GTAuto4](https://user-images.githubusercontent.com/2118535/229013374-0d912110-f7f3-4dd2-b826-17df3a56f3cb.png)
-![WRX-GTAuto5](https://user-images.githubusercontent.com/2118535/229013375-6f7e56ef-7b38-4c6a-85cd-219060852bee.png)
-![WRX-GTAuto6](https://user-images.githubusercontent.com/2118535/229013377-2e83c452-b2c1-408c-8ed1-434a8fc529c6.png)
+![WRX-GTAuto1](https://user-images.githubusercontent.com/2118535/235184356-c8b60541-fe2d-4977-aa6e-94255f2da1f4.png)
+![WRX-GTAuto2](https://user-images.githubusercontent.com/2118535/235184360-eea69b1a-ddfb-49ad-8c20-cc2d91fc9926.png)
+![WRX-GTAuto3](https://user-images.githubusercontent.com/2118535/235184362-92a847bd-8a3b-40a2-ae9e-62883f9f660a.png)
+![WRX-GTAuto4](https://user-images.githubusercontent.com/2118535/235184364-a77620b1-5af3-4334-8ab0-8dfa1cabb487.png)
+![WRX-GTAuto5](https://user-images.githubusercontent.com/2118535/235184366-72222d19-9578-4645-90a2-4f7aa1fee268.png)
+![WRX-GTAuto6](https://user-images.githubusercontent.com/2118535/235184367-827b8f7d-be34-4291-b23b-eb5bfc1d46a8.png)
 
 - Non-Standard Rim Size
 - Wide Offset
@@ -16,8 +16,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![WRX-TuningPage1](https://user-images.githubusercontent.com/2118535/229013481-b79617ec-aafe-4b31-a8d2-aea25b270345.png)
-![WRX-TuningPage2](https://user-images.githubusercontent.com/2118535/229013483-7dae5404-2a83-482f-9e97-9bb395139f4b.png)
+![WRX-TuningPage1](https://user-images.githubusercontent.com/2118535/235185187-05fd6064-f045-45b1-8661-66c18de17ef0.png)
+![WRX-TuningPage2](https://user-images.githubusercontent.com/2118535/235185190-75394706-695c-4f58-817b-fc8623968394.png)
 
 - Sports: Hard front tyres
 - Sports: Hard rear tyres
@@ -27,10 +27,10 @@
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
-- 339 Rear Downforce
+- 338 Rear Downforce
 - Full Control Computer
   - 100% Output
-- 159kg Ballast w/ 41 Positioning
+- 159kg Ballast w/ 40 Positioning
 - Close-Ratio: Low Transmission
 - Nitrous
   - 70% Output
