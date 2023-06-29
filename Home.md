@@ -28,6 +28,8 @@ If this still doesn't work, you can install Remote Play v5.5 and patch it yourse
 [Patcher](https://github.com/xeropresence/remoteplay-version-patcher/releases)<br>
 Uninstall your current version of Remote Play, install 5.5 & run the patcher on it.
 
+Note: a patched v5.5 will appear in all places as v6.0! The only way to know if you have a working patched version is to try it.
+
 ## Usage guide
 
 **ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/ViGEm/ViGEmBus/releases)**
