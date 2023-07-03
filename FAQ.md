@@ -22,6 +22,10 @@ Verify every single part of your tune against those listed.
 - [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected laps 1m16s to 1m24s)
 - [[Subaru WRX STI Type S '14|WRX]] (expected laps 1m16s to 1m24s)
 
+Also check your controls and assists are correct:
+You must set Pedal Controls to R2/L2, Steering to Left Stick, and Nitrous to R3 button.
+Assists are set to automatic gearing, TCS 0, ASM off, Countersteer Assist off.
+
 # What does "Current State" mean?
 **This is what ClubmanSharp believes to be the current "menu" state of the game.<br>**
 As it does not use pixel checks, it must use the changes in received data to determine what's happening.<br>
