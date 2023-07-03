@@ -26,6 +26,11 @@ Also check your controls and assists are correct:
 You must set Pedal Controls to R2/L2, Steering to Left Stick, and Nitrous to R3 button.
 Assists are set to automatic gearing, TCS 0, ASM off, Countersteer Assist off.
 
+# I keep losing the Clean Race Bonus!
+First, try rerolling your AI grid by exiting the event and reentering.<br>
+If you've done that multiple times and you keep getting bad AI, you can reduce the Max Throttle setting to artificially slow the bot down so that it doesn't lap the AI near the end of the race.<br>
+I recommend using a value of around 240 to be safe for almost all grids.
+
 # What does "Current State" mean?
 **This is what ClubmanSharp believes to be the current "menu" state of the game.<br>**
 As it does not use pixel checks, it must use the changes in received data to determine what's happening.<br>
@@ -50,20 +55,12 @@ If the game stays stuck, the bot will give up and show an error message.<br>
 However, most of the time, this sequence should resolve the situation.
 
 # What does "Estimated Credits" mean?
-
 As it does not use pixel checks, ClubmanSharp has no way of knowing if it acquired a Clean Race Bonus.<br>
 As such, this value is:<br>
 `(1st Place race reward + (Clean Race Bonus × estimated Clean Race Bonus success chance)) × races completed`<br>
 `(70,000 Cr + (35,000 Cr × 98%)) × races completed`
 
-# I keep losing the Clean Race Bonus!
-
-First, try rerolling your AI grid by exiting the event and reentering.<br>
-If you've done that multiple times and you keep getting bad AI, you can reduce the Max Throttle setting to artificially slow the bot down so that it doesn't lap the AI near the end of the race.<br>
-I recommend using a value of 250.
-
 # What's the point of HidHide / my mouse is moving around! Help!
-
 [**HidHide**](https://github.com/ViGEm/HidHide/releases) is a tool that can only show controller inputs to specific applications.<br>
 This allows you to only provide Remote Play with access to the virtual controller.
 
