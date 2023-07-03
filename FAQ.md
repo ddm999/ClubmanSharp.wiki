@@ -10,6 +10,18 @@
 **This might show as "Automatic" if you have no internet connection.**<br>
 Ensure you can actually boot the game up, then check again.
 
+# My car is just driving in a straight line at 30mph?
+Check your event.
+
+ClubmanSharp uses the Tokyo Expressway Clubman Cup **Plus** event, _not_ the Japanese Clubman Cup 550 event.
+
+# My lap times are much slower than the expected times listed on the wiki homepage!
+Verify every single part of your tune against those listed.
+
+- [[Lancer Evolution IV GSR '96|Evo-IV-'96]] (expected laps 1m14s to 1m21s)
+- [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected laps 1m16s to 1m24s)
+- [[Subaru WRX STI Type S '14|WRX]] (expected laps 1m16s to 1m24s)
+
 # What does "Current State" mean?
 **This is what ClubmanSharp believes to be the current "menu" state of the game.<br>**
 As it does not use pixel checks, it must use the changes in received data to determine what's happening.<br>
