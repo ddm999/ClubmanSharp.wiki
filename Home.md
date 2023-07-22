@@ -30,8 +30,12 @@ Uninstall your current version of Remote Play, install 5.5 & run the patcher on 
 
 Note: a patched v5.5 will appear in all places (even Windows) as v6.0! The only way to know if you have a working patched version is to try it.
 
-## Usage guide
+## Remote Play alternative
+**If you have issues using Remote Play, you can [try using Chiaki instead](https://sr.ht/~thestr4ng3r/chiaki/#installing).**<br>
+Chiaki is an open-source alternative to the official Remote Play client.<br>
+However, support for installing and setting up Chiaki will not be provided here.
 
+## Usage guide
 **ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/ViGEm/ViGEmBus/releases)**
 
 ClubmanSharp uses the Tokyo Expressway Clubman Cup **Plus** event, _not_ the Japanese Clubman Cup 550 event.<br>
@@ -78,7 +82,6 @@ Click on the car's name to view the setup required.
   - (available from Brand Central)
 
 ## Upcoming feature roadmap
-
 [See upcoming milestones here.](https://github.com/ddm999/ClubmanSharp/milestones?direction=asc&sort=due_date&state=open)
 
 ## Licensing
