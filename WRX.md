@@ -59,4 +59,11 @@
 - Countersteer Assist off
 
 ## Controller Settings
+
+The WRX and GTO behave differently depending on the network environment. Adjust accordingly if lap times are not within spec, taking into account engine and oil degradation. 
+
+Ethernet on all devices:
 - Controller Steering Sensitivity 10
+
+Wifi on all devices:
+- Controller Steering Sensitivity 4
