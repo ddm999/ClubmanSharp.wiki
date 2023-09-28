@@ -15,20 +15,13 @@ All tunes listed here are now up to date and working.<br>
 Due to suspension changes, collisions with walls slow the cars down much more than previously. This causes turn attempts to be exaggerated.  All tunes will NOT use the steering angle adapter kit.  It is not recommended to use or keep Steering Angle Kits installed.<br>
 WRX Tune updated for 1.32+. It was the only car to have its PP affected by the steering wheel fix.
 
-## Update for Remote Play v6.0
-**Remote Play v6.0 currently does not work with ViGEmBus**, the virtual controller system that ClubmanSharp uses.<br>
-ClubmanSharp v1.1.1+ has a built-in system to find and replace the executable with a patched v5.5 executable: this will **look exactly the same as v6.0** (all version numbers are patched) but will correctly work with ClubmanSharp.
+## Update for Remote Play v6.0+
+**Remote Play v6.0/6.5+ currently does not work with ViGEmBus**, the virtual controller system that ClubmanSharp uses.<br>
+~~ClubmanSharp v1.1.1+ has a built-in system to find and replace the executable with a patched v5.5 executable: this will **look exactly the same as v6.0** (all version numbers are patched) but will correctly work with ClubmanSharp.~~
 
-Be sure to actually read all the information that the program gives to you.<br>
-If the overwrite fails, there will be a RemotePlay.exe in ClubmanSharp's folder.<br>
-You can move this over the top of your Remote Play install (by default, this is "C:\Program Files (x86)\Sony\PS Remote Play") to manually install the patched version.
+Until ClubmanSharp is updated for the recent RemotePlay 6.5 release, the current method to patch ClubmanSharp is to install RemotePlay 6.5 then overwrite the files in its install directory (usually located at "C:\Program Files (x86)\Sony\PS Remote Play" ) with the files from the following zip:
 
-If this still doesn't work, you can install Remote Play v5.5 and patch it yourself. The 5.5 Installer and Patcher are linked below:<br>
-[Installer](https://cdn.discordapp.com/attachments/1003642204960596069/1086311244643975339/remote-play-5.5.0.08250-installer.exe)<br>
-[Patcher](https://github.com/xeropresence/remoteplay-version-patcher/releases)<br>
-Uninstall your current version of Remote Play, install 5.5 & run the patcher on it.
-
-Note: a patched v5.5 will appear in all places (even Windows) as v6.0! The only way to know if you have a working patched version is to try it.
+[Zip with patch files to overwrite those in the installation directory](https://cdn.discordapp.com/attachments/1003642204960596069/1151876659641864202/PS_Remote_Play.zip)
 
 ## Remote Play alternative
 **If you have issues using Remote Play, you can [try using Chiaki instead](https://sr.ht/~thestr4ng3r/chiaki/#installing).**<br>
