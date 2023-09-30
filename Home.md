@@ -12,11 +12,14 @@ As well as all beta testers, including:<br>
 
 ### Update for Remote Play v6.0+
 Remote Play v6.0 and future do not work with the virtual controller system that ClubmanSharp uses.<br>
-Therefore, ClubmanSharp v1.2.0 has a built-in system to replace the required Remote Play files with the v5.5 version, modified to report as version 100. This allows the program to pass the version check, and it still works fine.<br>
+Therefore, ClubmanSharp v1.2.0 has a built-in system to replace the required Remote Play files with the v5.5 version, modified to report as version 100.<br>
+This allows the program to pass the version check, and it still works fine.<br>
 You can run the built-in patcher from the startup page in ClubmanSharp.
 
-You can manually patch by installing the latest version of Remote Play and then overwriting the files in it's install directory (usually located at "C:\Program Files (x86)\Sony\PS Remote Play") with the files from the following zip:
+If the patch does not seem to work, it may leave the patch files in the ClubmanSharp directory.<br>
+You can follow the steps below for manual patching with the files downloaded by ClubmanSharp.
 
+You can manually patch by installing the latest version of Remote Play and then overwriting the files in it's install directory (usually located at "C:\Program Files (x86)\Sony\PS Remote Play") with the files from the following zip:<br>
 [Zip with patch files to overwrite those in the installation directory](https://gt-mod.site/PS_Remote_Play_v550_patch.zip)
 
 ### Remote Play alternative
