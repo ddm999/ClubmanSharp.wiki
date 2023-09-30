@@ -10,18 +10,16 @@ As well as all beta testers, including:<br>
 • likes2stare<br>
 • BraveBear<br>
 
-## Temporary Startup Instructions for 1.38
-The new Weather Radar button has broken the current ClubmanSharp's startup procedure. As a workaround, manually begin the race, then press "Start" on ClubmanSharp. The race will pause then restart, and ClubmanSharp will continue as normal.
+### Update for Remote Play v6.0+
+Remote Play v6.0 and future do not work with the virtual controller system that ClubmanSharp uses.<br>
+Therefore, ClubmanSharp v1.2.0 has a built-in system to replace the required Remote Play files with the v5.5 version, modified to report as version 100. This allows the program to pass the version check, and it still works fine.<br>
+You can run the built-in patcher from the startup page in ClubmanSharp.
 
-## Update for Remote Play v6.0+
-**Remote Play v6.0/6.5+ currently does not work with ViGEmBus**, the virtual controller system that ClubmanSharp uses.<br>
-~~ClubmanSharp v1.1.1+ has a built-in system to find and replace the executable with a patched v5.5 executable: this will **look exactly the same as v6.0** (all version numbers are patched) but will correctly work with ClubmanSharp.~~
+You can manually patch by installing the latest version of Remote Play and then overwriting the files in it's install directory (usually located at "C:\Program Files (x86)\Sony\PS Remote Play") with the files from the following zip:
 
-Until ClubmanSharp is updated for the recent RemotePlay 6.5 release, the current method to patch ClubmanSharp is to install RemotePlay 6.5 then overwrite the files in its install directory (usually located at "C:\Program Files (x86)\Sony\PS Remote Play" ) with the files from the following zip:
+[Zip with patch files to overwrite those in the installation directory](https://gt-mod.site/PS_Remote_Play_v550_patch.zip)
 
-[Zip with patch files to overwrite those in the installation directory](https://cdn.discordapp.com/attachments/1003642204960596069/1151876659641864202/PS_Remote_Play.zip)
-
-## Remote Play alternative
+### Remote Play alternative
 **If you have issues using Remote Play, you can [try using Chiaki instead](https://sr.ht/~thestr4ng3r/chiaki/#installing).**<br>
 Chiaki is an open-source alternative to the official Remote Play client.<br>
 However, support for installing and setting up Chiaki will not be provided here.
