@@ -1,5 +1,5 @@
 ## GT7 Update 1.44
-GT7 Update 1.44 has slightly changed the way PP is calculated, as such most tunes here are not broken. Fixes for these tunes will be available within a few hours.
+GT7 Update 1.44 has slightly changed the way PP is calculated, as such most tunes here are broken. Fixes for these tunes will be available within a few hours.
 
 ## Info
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
