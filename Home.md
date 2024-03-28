@@ -1,3 +1,6 @@
+## GT7 Update 1.44
+GT7 Update 1.44 has slightly changed the way PP is calculated, as such most tunes here are not broken. Fixes for these tunes will be available within a few hours.
+
 ## Info
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
 Using the GT7 SimInterface found & documented by [Nenkai](https://github.com/Nenkai)<br>
