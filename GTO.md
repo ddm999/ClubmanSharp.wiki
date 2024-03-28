@@ -1,11 +1,10 @@
 ## Required GT Auto parts
-![GTO-GTAuto1](https://user-images.githubusercontent.com/2118535/229013807-200b636a-e79d-4c2e-8e34-f681714fd52f.png)
-![GTO-GTAuto2](https://user-images.githubusercontent.com/2118535/229013808-840e4e4b-a638-4ddd-86cf-53f411694e46.png)
-![GTO-GTAuto3](https://user-images.githubusercontent.com/2118535/229013810-d9d4af29-acd7-4275-b8a5-9c88ee06358c.png)
-![GTO-GTAuto4](https://user-images.githubusercontent.com/2118535/229013812-91f352be-059d-4ae1-a731-605bdfe34685.png)
-![GTO-GTAuto5](https://user-images.githubusercontent.com/2118535/229013816-abc37570-a6c5-42dd-99ec-9510e5976495.png)
-![GTO-GTAuto6](https://user-images.githubusercontent.com/2118535/229013819-a7c873e2-5040-453b-a8b1-1a602be2fd10.png)
-
+![GTO-GTAuto1](https://github.com/ddm999/ClubmanSharp/assets/2118535/8cad83d8-5f9f-465a-ba62-1d71f121ceae)
+![GTO-GTAuto2](https://github.com/ddm999/ClubmanSharp/assets/2118535/5bd70252-6eb3-414b-b5d0-95a155fbc78a)
+![GTO-GTAuto3](https://github.com/ddm999/ClubmanSharp/assets/2118535/a0632345-8b75-477b-a6c7-4c0f8fe39e8c)
+![GTO-GTAuto4](https://github.com/ddm999/ClubmanSharp/assets/2118535/dc05f323-0df3-4646-aa83-f1f3b95d72e8)
+![GTO-GTAuto5](https://github.com/ddm999/ClubmanSharp/assets/2118535/5f0e1a2f-6039-458f-a962-7408db1b7c60)
+![GTO-GTAuto6](https://github.com/ddm999/ClubmanSharp/assets/2118535/a04b2d17-8d8a-44fa-905c-b4922ccfe45d)
 
 - **Standard** Rim Size
 - Wide Offset
@@ -17,9 +16,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![GTO-TuningPage1](https://user-images.githubusercontent.com/2118535/229014416-faf06943-3ffc-4c8b-94d3-fa17213f8716.png)
-![GTO-TuningPage2](https://user-images.githubusercontent.com/2118535/229014418-7f1e567a-b286-4f1e-a49c-226db7aeed78.png)
-
+![GTO-TuningPage1](https://github.com/ddm999/ClubmanSharp/assets/2118535/c80cc02f-1504-4a45-a785-d7f81eb1aabf)
+![GTO-TuningPage2](https://github.com/ddm999/ClubmanSharp/assets/2118535/6da43638-962c-4859-baf8-a4e14d739230)
 
 - Sports: Hard front tyres
 - Sports: Hard rear tyres
