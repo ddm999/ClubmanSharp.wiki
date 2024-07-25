@@ -1,5 +1,7 @@
-## GT7 Update 1.44+
-GT7 Update 1.44 has slightly changed the way PP is calculated. The wiki has been updated with new working tunes.
+## GT7 Update 1.49
+We're gonna wait for whatever this is to be fixed before tuning for the new physics. Enjoy the bouncing.
+
+https://github.com/user-attachments/assets/17eaddb2-1e7a-4a57-8ad1-7fd5b0c21695
 
 ## Info
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
