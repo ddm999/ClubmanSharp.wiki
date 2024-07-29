@@ -1,7 +1,5 @@
 ## GT7 Update 1.49
-We're gonna wait for whatever this is to be fixed before tuning for the new physics. Enjoy the bouncing.
-
-https://github.com/user-attachments/assets/17eaddb2-1e7a-4a57-8ad1-7fd5b0c21695
+Tunes have been updated for 1.49. Due to the suspension bug, times are significantly slower than in the previous patch.
 
 ## Info
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
@@ -71,12 +69,12 @@ This tool can be used to hide the emulated controller from all applications exce
 ## Supported tunes
 Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
-- [[Lancer Evolution IV GSR '96|Evo-IV-'96]] (expected laps 1m14s to 1m21s)
+- [[Lancer Evolution IV GSR '96|Evo-IV-'96]] (expected race time ~6:35-6:37)
   - (only available from Used Car Dealership)
-- [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected laps 1m16s to 1m24s)
-  - (only available from Used Car Dealership or rewarded from all Golds on B Licence)
-- [[Subaru WRX STI Type S '14|WRX]] (expected laps 1m16s to 1m24s)
+- [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:44-6:46)
   - (available from Brand Central)
+- [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected race time ~6:45-6:47)
+  - (only available from Used Car Dealership or rewarded from all Golds on B Licence)
 
 ## Upcoming feature roadmap
 [See upcoming milestones here.](https://github.com/ddm999/ClubmanSharp/milestones?direction=asc&sort=due_date&state=open)
