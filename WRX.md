@@ -1,10 +1,10 @@
 ## Required GT Auto parts
-![WRX-GTAuto1](https://github.com/ddm999/ClubmanSharp/assets/2118535/4a389616-e533-4f8a-9bc3-4c406e116fe5)
-![WRX-GTAuto2](https://github.com/ddm999/ClubmanSharp/assets/2118535/21896abe-4c4a-4391-bb2c-0d56e60cdb29)
-![WRX-GTAuto3](https://github.com/ddm999/ClubmanSharp/assets/2118535/a44c0c9f-efdb-4965-b5dd-fd4e755e529d)
-![WRX-GTAuto4](https://github.com/ddm999/ClubmanSharp/assets/2118535/2bbb4d1c-8ca0-4664-9eaf-4003f27d2d33)
-![WRX-GTAuto5](https://github.com/ddm999/ClubmanSharp/assets/2118535/25a07ad5-64f6-49bc-bb70-06c2e8fb4f71)
-![WRX-GTAuto6](https://github.com/ddm999/ClubmanSharp/assets/2118535/a9caeb6c-fb93-44d6-9659-6301613b7a5b)
+![WRX-GTAuto1](https://github.com/user-attachments/assets/1f6cdd67-83af-49bf-aa53-100c0b4cae6e)
+![WRX-GTAuto2](https://github.com/user-attachments/assets/d3ea508f-7117-4de5-a57a-3cb16e937608)
+![WRX-GTAuto3](https://github.com/user-attachments/assets/8705cd38-7940-489b-8c17-a1da473b4f82)
+![WRX-GTAuto4](https://github.com/user-attachments/assets/2fadd790-5e8c-445e-b84d-ba79d52cb8af)
+![WRX-GTAuto5](https://github.com/user-attachments/assets/152dd8f6-c5a4-4bca-8b22-6fe86f31ae26)
+![WRX-GTAuto6](https://github.com/user-attachments/assets/f9d5edc3-90d2-46d2-840b-e5383ce47842)
 
 - Non-Standard Rim Size
 - Wide Offset
@@ -16,27 +16,26 @@
 - Any Roll Cage
 
 ## Tuning options
-![WRX-TuningPage1](https://github.com/ddm999/ClubmanSharp/assets/2118535/a656c189-1ce7-4b61-9c01-09ab33cc6ac7)
-![WRX-TuningPage2](https://github.com/ddm999/ClubmanSharp/assets/2118535/4d8a63bd-950a-4eb4-8179-1d0425470172)
+![WRX-TuningPage1](https://github.com/user-attachments/assets/fd45aaad-5782-4ca8-aa5f-1e62987adfe4)
+![WRX-TuningPage2](https://github.com/user-attachments/assets/7b5c59db-bced-47d0-be65-f812d3906482)
 
 - Sports: Hard front tyres
 - Sports: Hard rear tyres
 - Normal Suspension
 - **Two-Way** LSD
-  - Default settings
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
-- **337** Rear Downforce
+- **339** Rear Downforce
 - Full Control Computer
-  - 100% Output
-- **160**kg Ballast w/ **39** Positioning
+  - 90% Output
+- **164**kg Ballast w/ **-50** Positioning
 - Close-Ratio: Low Transmission
 - Nitrous
   - 70% Output
 - High RPM Turbocharger
 - Anti-Lag System
-  - Strong
+  - **Weak**
 - Racing Intercooler
 - Racing Air Filter
 - **Sports** Muffler
