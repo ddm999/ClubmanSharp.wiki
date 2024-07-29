@@ -16,8 +16,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![GTO-TuningPage1](https://github.com/ddm999/ClubmanSharp/assets/2118535/c80cc02f-1504-4a45-a785-d7f81eb1aabf)
-![GTO-TuningPage2](https://github.com/ddm999/ClubmanSharp/assets/2118535/6da43638-962c-4859-baf8-a4e14d739230)
+![GTO-TuningPage1](https://github.com/user-attachments/assets/1f027a39-0abd-4a5c-9b89-b70f87a0fda4)
+![GTO-TuningPage2](https://github.com/user-attachments/assets/ce50c137-d0a2-4fb4-9386-7588b52e15fd)
 
 - Sports: Hard front tyres
 - Sports: Hard rear tyres
