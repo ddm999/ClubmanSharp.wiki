@@ -1,10 +1,10 @@
 ## Required GT Auto parts
-![GTO-GTAuto1](https://github.com/ddm999/ClubmanSharp/assets/2118535/8cad83d8-5f9f-465a-ba62-1d71f121ceae)
-![GTO-GTAuto2](https://github.com/ddm999/ClubmanSharp/assets/2118535/5bd70252-6eb3-414b-b5d0-95a155fbc78a)
-![GTO-GTAuto3](https://github.com/ddm999/ClubmanSharp/assets/2118535/a0632345-8b75-477b-a6c7-4c0f8fe39e8c)
-![GTO-GTAuto4](https://github.com/ddm999/ClubmanSharp/assets/2118535/dc05f323-0df3-4646-aa83-f1f3b95d72e8)
-![GTO-GTAuto5](https://github.com/ddm999/ClubmanSharp/assets/2118535/5f0e1a2f-6039-458f-a962-7408db1b7c60)
-![GTO-GTAuto6](https://github.com/ddm999/ClubmanSharp/assets/2118535/a04b2d17-8d8a-44fa-905c-b4922ccfe45d)
+![GTO-GTAuto1](https://github.com/user-attachments/assets/24855d84-0068-4aef-b5bf-93aa2c50fb40)
+![GTO-GTAuto2](https://github.com/user-attachments/assets/348c4171-cb88-4823-9e0e-4d56195ac5b2)
+![GTO-GTAuto3](https://github.com/user-attachments/assets/75b36bb9-0c25-474e-b9f7-d01473087da2)
+![GTO-GTAuto4](https://github.com/user-attachments/assets/11bd418d-50a1-46bb-a74d-72df4c1fee41)
+![GTO-GTAuto5](https://github.com/user-attachments/assets/61ab1f07-d8e2-4fc0-a132-186f63865e53)
+![GTO-GTAuto6](https://github.com/user-attachments/assets/018a7f9b-e7f0-462d-a671-698fa0736496)
 
 - **Standard** Rim Size
 - Wide Offset
@@ -22,23 +22,23 @@
 - Sports: Hard front tyres
 - Sports: Hard rear tyres
 - Normal Suspension
-- Fully Customisable LSD
+- Fully Customizable LSD
   - Default settings
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
 - 200 Rear Downforce
 - Full Control Computer
-  - 90% Output
-- 199kg Ballast w/ 12 Positioning
+  - **86**% Output
+- **156**kg Ballast w/ **-41** Positioning
 - Close-Ratio: Low Transmission
 - Nitrous
   - 100% Output
 - High RPM Turbocharger
 - Anti-Lag System
-  - Strong
+  - **Weak**
 - **Sports** Intercooler (High Capacity Intercooler)
-- Racing Air Filter
+- **Sports** Air Filter
 - Racing Muffler
 - Racing Exhaust Manifold
 - **Normal** Clutch & Flywheel
