@@ -23,9 +23,9 @@
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
-- 219 Rear Downforce
+- **219** Rear Downforce
 - Full Control Computer
-  - 97% Output
+  - **97**% Output
 - 164kg Ballast w/ **-49** Positioning
 - **Normal** Transmission
 - Nitrous
