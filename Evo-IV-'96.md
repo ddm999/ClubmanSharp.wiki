@@ -1,7 +1,7 @@
 ## Required GT Auto parts
-![EvoIV-GTAuto1](https://github.com/ddm999/ClubmanSharp/assets/2118535/9ce17d16-94f8-4716-a7b3-7af0211e728b)
-![EvoIV-GTAuto5](https://github.com/ddm999/ClubmanSharp/assets/2118535/8d9e30f6-398a-4d2c-b4b7-c607ae734267)
-![EvoIV-GTAuto6](https://github.com/ddm999/ClubmanSharp/assets/2118535/69c19f46-888f-4b62-81a6-4aa9516915cb)
+![EvoIV-GTAuto1](https://github.com/user-attachments/assets/4223c7bb-9264-4a5f-b4fa-18d3b4187eda)
+![EvoIV-GTAuto5](https://github.com/user-attachments/assets/4e380b50-0de6-4ea2-b0dc-c28defd8a4af)
+![EvoIV-GTAuto6](https://github.com/user-attachments/assets/953d736a-8497-47ad-bbae-acc9b1146f6f)
 
 - Standard Rim Size
 - Wide Offset
@@ -13,21 +13,20 @@
 - Any Roll Cage
 
 ## Tuning options
-![EvoIV-TuningPage1](https://github.com/ddm999/ClubmanSharp/assets/2118535/702ccdb7-6b56-4475-a88e-c7d02e37873c)
-![EvoIV-TuningPage2](https://github.com/ddm999/ClubmanSharp/assets/2118535/5f5be93f-d6b3-4ce9-9a29-94d38772e275)
+![EvoIV-TuningPage1](https://github.com/user-attachments/assets/36625c5c-3a32-40db-a9c7-20279a26d372)
+![EvoIV-TuningPage2](https://github.com/user-attachments/assets/97c98bf7-d39c-4b38-96a9-5a9cc0bd6a98)
 
 - Sports: Hard front tyres
-- Sports: Soft rear tyres
+- Sports: Hard rear tyres
 - Normal Suspension
-- Fully Customised LSD
-  - Default settings
+- **Two-Way** LSD
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
-- 220 Rear Downforce
+- 219 Rear Downforce
 - Full Control Computer
-  - 100% Output
-- 153kg Ballast w/ **40** Positioning
+  - 94% Output
+- 172kg Ballast w/ **-50** Positioning
 - **Normal** Transmission
 - Nitrous
   - 100% Output
