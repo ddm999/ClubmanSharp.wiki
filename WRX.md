@@ -28,7 +28,7 @@
 - 0 Front Downforce
 - **339** Rear Downforce
 - Full Control Computer
-  - 90% Output
+  - **90**% Output
 - **164**kg Ballast w/ **-50** Positioning
 - Close-Ratio: Low Transmission
 - Nitrous
