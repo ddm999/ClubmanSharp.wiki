@@ -1,5 +1,5 @@
-## GT7 Update 1.49
-Tunes have been updated for 1.49. Due to the suspension bug, times are significantly slower than in the previous patch.
+## GT7 Update 1.50+
+Tunes are being worked on for 1.50. Please wait patiently while tunes are found and tested. Suspension issues are less common but still interfere with certain ballast combinations.
 
 ## Info
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
