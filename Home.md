@@ -69,12 +69,10 @@ This tool can be used to hide the emulated controller from all applications exce
 ## Supported tunes
 Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
-- [[Lancer Evolution IV GSR '96|Evo-IV-'96]] (expected race time ~6:35-6:37)
+- [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] (expected race time ~6:36-6:38)
   - (only available from Used Car Dealership)
-- [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:44-6:46)
-  - (available from Brand Central)
-- [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected race time ~6:45-6:47)
-  - (only available from Used Car Dealership or rewarded from all Golds on B Licence)
+- [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:41-6:43)
+  - (available from Brand Central or rewarded with 3rd place or higher on Trial Mountain Circuit during Menu Book 19: Japanese Rally Base Cars)
 
 ## Upcoming feature roadmap
 [See upcoming milestones here.](https://github.com/ddm999/ClubmanSharp/milestones?direction=asc&sort=due_date&state=open)
