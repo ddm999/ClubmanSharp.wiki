@@ -1,10 +1,10 @@
 ## Required GT Auto parts
-![WRX-GTAuto1](https://github.com/user-attachments/assets/1f6cdd67-83af-49bf-aa53-100c0b4cae6e)
-![WRX-GTAuto2](https://github.com/user-attachments/assets/d3ea508f-7117-4de5-a57a-3cb16e937608)
-![WRX-GTAuto3](https://github.com/user-attachments/assets/8705cd38-7940-489b-8c17-a1da473b4f82)
-![WRX-GTAuto4](https://github.com/user-attachments/assets/2fadd790-5e8c-445e-b84d-ba79d52cb8af)
-![WRX-GTAuto5](https://github.com/user-attachments/assets/152dd8f6-c5a4-4bca-8b22-6fe86f31ae26)
-![WRX-GTAuto6](https://github.com/user-attachments/assets/f9d5edc3-90d2-46d2-840b-e5383ce47842)
+![WRX-GTAuto1](https://github.com/user-attachments/assets/d8dcdf0d-80ac-40ba-830c-0a7d4d3a3a18)
+![WRX-GTAuto2](https://github.com/user-attachments/assets/64bc8421-ae96-4580-b3b0-a0a9aab3dfc1)
+![WRX-GTAuto3](https://github.com/user-attachments/assets/25f03334-9ef6-4aab-bc41-b383558aeb5d)
+![WRX-GTAuto4](https://github.com/user-attachments/assets/614f297d-af10-42d2-8396-217058318e3f)
+![WRX-GTAuto5](https://github.com/user-attachments/assets/a1de80e9-e99e-4acd-8211-8926efcbd653)
+![WRX-GTAuto6](https://github.com/user-attachments/assets/b8b148c5-34f5-4b94-b468-def1bb7b3bc5)
 
 - Non-Standard Rim Size
 - Wide Offset
@@ -16,20 +16,21 @@
 - Any Roll Cage
 
 ## Tuning options
-![WRX-TuningPage1](https://github.com/user-attachments/assets/fd45aaad-5782-4ca8-aa5f-1e62987adfe4)
-![WRX-TuningPage2](https://github.com/user-attachments/assets/7b5c59db-bced-47d0-be65-f812d3906482)
+![WRX-TuningPage1](https://github.com/user-attachments/assets/a7720442-6f24-4dc3-86f3-f44d58901359)
+![WRX-TuningPage2](https://github.com/user-attachments/assets/0ca9cfd9-690c-450a-add1-40e21ae589ab)
 
 - Sports: Hard front tyres
-- Sports: Hard rear tyres
+- Sports: Soft rear tyres
 - Normal Suspension
-- **Two-Way** LSD
+- Fully Customized LSD
+  - Default Settings
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
-- **339** Rear Downforce
+- **338** Rear Downforce
 - Full Control Computer
   - **90**% Output
-- **164**kg Ballast w/ **-50** Positioning
+- **144**kg Ballast w/ **25** Positioning
 - Close-Ratio: Low Transmission
 - Nitrous
   - 70% Output
