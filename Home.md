@@ -1,5 +1,5 @@
 ## GT7 Update 1.52+
-Tunes have been updated for the new suspension changes in 1.50. The WRX has updated ballast and downforce values for 1.52+ 
+Tunes have been updated for the new suspension changes in 1.50. The [[WRX]] has updated ballast and downforce values for 1.52+ 
 
 Due to the suspension changes hindering their performance, the GTO Twin Turbo and Lancer Evolution IV have been retired. The [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] is currently the fastest tune.
 
