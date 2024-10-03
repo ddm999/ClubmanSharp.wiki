@@ -1,5 +1,5 @@
-## GT7 Update 1.50+
-Tunes have been updated for the new suspension changes in 1.50. 
+## GT7 Update 1.52+
+Tunes have been updated for the new suspension changes in 1.50. The WRX has updated ballast and downforce values for 1.52+ 
 
 Due to the suspension changes hindering their performance, the GTO Twin Turbo and Lancer Evolution IV have been retired. The [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] is currently the fastest tune.
 
@@ -73,7 +73,7 @@ Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
 - [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] (expected race time ~6:36-6:38)
   - (only available from Used Car Dealership)
-- [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:41-6:43)
+- [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:42-6:44)
   - (available from Brand Central or rewarded with 3rd place or higher on Trial Mountain Circuit during Menu Book 19: Japanese Rally Base Cars)
 
 ## Upcoming feature roadmap
