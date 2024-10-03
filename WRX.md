@@ -1,10 +1,10 @@
 ## Required GT Auto parts
-![WRX-GTAuto1](https://github.com/user-attachments/assets/d8dcdf0d-80ac-40ba-830c-0a7d4d3a3a18)
-![WRX-GTAuto2](https://github.com/user-attachments/assets/64bc8421-ae96-4580-b3b0-a0a9aab3dfc1)
-![WRX-GTAuto3](https://github.com/user-attachments/assets/25f03334-9ef6-4aab-bc41-b383558aeb5d)
-![WRX-GTAuto4](https://github.com/user-attachments/assets/614f297d-af10-42d2-8396-217058318e3f)
-![WRX-GTAuto5](https://github.com/user-attachments/assets/a1de80e9-e99e-4acd-8211-8926efcbd653)
-![WRX-GTAuto6](https://github.com/user-attachments/assets/b8b148c5-34f5-4b94-b468-def1bb7b3bc5)
+![WRX-GTAuto1](https://github.com/user-attachments/assets/e3ea49de-77c9-4bcb-a739-5be030a25b6d)
+![WRX-GTAuto2](https://github.com/user-attachments/assets/bde781b8-01fb-4931-b2d2-77efc3759f37)
+![WRX-GTAuto3](https://github.com/user-attachments/assets/ea480d68-87c3-496d-a453-f95cdab50530)
+![WRX-GTAuto4](https://github.com/user-attachments/assets/e613f3ce-1f60-4e95-af97-ebaa750608c3)
+![WRX-GTAuto5](https://github.com/user-attachments/assets/6f864c1d-62b7-4df3-a6a4-84fdc0607a76)
+![WRX-GTAuto6](https://github.com/user-attachments/assets/526e2085-a65a-4aae-91a6-8fdec91dba39)
 
 - Non-Standard Rim Size
 - Wide Offset
@@ -16,8 +16,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![WRX-TuningPage1](https://github.com/user-attachments/assets/a7720442-6f24-4dc3-86f3-f44d58901359)
-![WRX-TuningPage2](https://github.com/user-attachments/assets/0ca9cfd9-690c-450a-add1-40e21ae589ab)
+![WRX-TuningPage1](https://github.com/user-attachments/assets/97c676c8-2ebb-4421-8e25-32b67011eef3)
+![WRX-TuningPage2](https://github.com/user-attachments/assets/d5530653-a288-440c-a026-d937325f60bd)
 
 - Sports: Hard front tyres
 - Sports: Soft rear tyres
@@ -27,10 +27,10 @@
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
-- **338** Rear Downforce
+- **334** Rear Downforce
 - Full Control Computer
   - **90**% Output
-- **144**kg Ballast w/ **25** Positioning
+- **144**kg Ballast w/ **-44** Positioning
 - Close-Ratio: Low Transmission
 - Nitrous
   - 70% Output
