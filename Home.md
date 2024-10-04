@@ -1,9 +1,9 @@
 ## GT7 Update 1.52+
 Tunes have been updated for the new suspension changes in 1.50. 
 
-Due to the suspension changes hindering their performance, the GTO Twin Turbo and Lancer Evolution IV have been retired. The [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] is currently the fastest tune.
-
- The [[WRX]] has updated ballast and downforce values for 1.52+
+The **engine swapped** [[Suzuki Jimny XC '18|Jimny]] is currently the fastest tune.<br>
+The [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] is best for those without Collector Level 50.<br>
+The [[Subaru WRX STI Type S '14|WRX]] has updated ballast and downforce values for 1.52+.
 
 ## Info
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
@@ -73,6 +73,8 @@ This tool can be used to hide the emulated controller from all applications exce
 ## Supported tunes
 Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
+- [[Suzuki Jimny XC '18|Jimny]] (expected race time ~6:29-6:32)
+  - (available from Brand Central - **Collector Level 50 required**)
 - [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] (expected race time ~6:36-6:38)
   - (only available from Used Car Dealership)
 - [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:42-6:44)
