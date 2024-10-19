@@ -11,7 +11,7 @@
 - Controller Steering Sensitivity **0**
 
 ## Required GT Auto parts
-![Jimny-GTAuto1](https://github.com/user-attachments/assets/7052dd34-9233-4e23-8bcc-4aaf3a84befe)
+![Jimny-GTAuto1](https://github.com/user-attachments/assets/2d7f6bde-4a14-4599-bae4-6cc1d4365111)
 ![Jimny-GTAuto2](https://github.com/user-attachments/assets/97ce712f-b565-4b5e-a30f-283370e41ad4)
 
 - K14C-Swift Engine Swap
