@@ -1,12 +1,3 @@
-## GT7 Update 1.54+
-Tunes have been updated for the new suspension changes in 1.50. 
-
-The **engine swapped** [[Suzuki Jimny Sierra JC '18|Sierra]] is currently the fastest tune.<br>
-- The throttle slider on the settings tab may be needed to keep Clean Race Bonus depending on the grid of opponents. This tune can collide into Position 5 at the end of the race.<br>
-
-The [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] is best for those without Collector Level 50.<br>
-The [[Subaru WRX STI Type S '14|WRX]] has updated ballast and downforce values for 1.52+.
-
 ## Info
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
 Using the GT7 SimInterface found & documented by [Nenkai](https://github.com/Nenkai)<br>
