@@ -68,6 +68,7 @@ Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
 - [[Suzuki Jimny Sierra JC '18|Sierra]] (expected race time ~6:16-6:20)
   - (available from Brand Central - **Collector Level 50 required**)
+    - This tune may require adjusting the throttle slider in the settings tab to keep Clean Race Bonus depending on the grid of opponents. Most lineups will cause the Sierra to collide into P5 near the end of the race, possibly losing CRB.
 - [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] (expected race time ~6:36-6:38)
   - (only available from Used Car Dealership)
 - [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:42-6:44)
