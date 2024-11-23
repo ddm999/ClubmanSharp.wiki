@@ -1,7 +1,7 @@
-## GT7 Update 1.52+
+## GT7 Update 1.54+
 Tunes have been updated for the new suspension changes in 1.50. 
 
-The **engine swapped** [[Suzuki Jimny XC '18|Jimny]] is currently the fastest tune.<br>
+The **engine swapped** [[Suzuki Jimny Sierra JC '18|Sierra]] is currently the fastest tune.<br> The throttle slider on the settings tab may be needed to keep Clean Race Bonus depending on the grid of opponents. This tune can collide into Position 5 at the end of the race.
 The [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] is best for those without Collector Level 50.<br>
 The [[Subaru WRX STI Type S '14|WRX]] has updated ballast and downforce values for 1.52+.
 
@@ -73,7 +73,7 @@ This tool can be used to hide the emulated controller from all applications exce
 ## Supported tunes
 Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
-- [[Suzuki Jimny XC '18|Jimny]] (expected race time ~6:29-6:32)
+- [[Suzuki Jimny Sierra JC '18|Sierra]] (expected race time ~6:16-6:20)
   - (available from Brand Central - **Collector Level 50 required**)
 - [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] (expected race time ~6:36-6:38)
   - (only available from Used Car Dealership)
