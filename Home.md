@@ -66,9 +66,11 @@ This tool can be used to hide the emulated controller from all applications exce
 ## Supported tunes
 Only the specific parts and tuning setup listed are definitely supported!<br>
 Click on the car's name to view the setup required.
-- [[Suzuki Jimny Sierra JC '18|Sierra]] (expected race time ~6:16-6:20)
+- [[Suzuki Jimny Sierra JC '18|JimnySierra]] (expected race time ~6:16-6:20)
   - (available from Brand Central - **Collector Level 50 required**)
     - Depending on the grid of opponents, this tune may require adjusting the throttle slider in the settings tab to keep Clean Race Bonus. Most lineups will cause the Sierra to collide into P5 near the end of the race, possibly losing CRB.
+- [[Suzuki Jimny XC '18|JimnyXC]] (expected race time ~6:29-6:32)
+  - (available from Brand Central - **Collector Level 50 required**)
 - [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] (expected race time ~6:36-6:38)
   - (only available from Used Car Dealership)
 - [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:42-6:44)
