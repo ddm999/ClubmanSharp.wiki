@@ -1,7 +1,7 @@
 # Engine swap required
 ### Collector Level 50 needed
 
-- This tune may require adjusting the throttle slider in the settings tab to keep Clean Race Bonus depending on the grid of opponents. Most lineups will cause the Sierra to collide into P5 near the end of the race, possibly losing CRB.
+- Depending on the grid of opponents, this tune may require adjusting the throttle slider in the settings tab to keep Clean Race Bonus. Most lineups will cause the Sierra to collide into P5 near the end of the race, possibly losing CRB.
 
 ## Assist settings
 - TCS 0
