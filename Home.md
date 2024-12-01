@@ -25,7 +25,10 @@ You can manually patch by installing the latest version of Remote Play and then 
 ### Remote Play alternative
 **If you have issues using Remote Play, you can [try using Chiaki instead](https://sr.ht/~thestr4ng3r/chiaki/#installing).**<br>
 Chiaki is an open-source alternative to the official Remote Play client.<br>
-However, support for installing and setting up Chiaki will not be provided here.
+However, support for installing and setting up Chiaki will not be provided here.<br>
+<br>
+There's also [an alternate to Chiaki still receiving new features: chiaki-ng](https://streetpea.github.io/chiaki-ng/).<br>
+As with Chiaki, this isn't used by us so we can't provide any support for it.
 
 ## Usage guide
 **ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/ViGEm/ViGEmBus/releases)**
