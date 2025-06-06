@@ -1,7 +1,7 @@
 ## Required GT Auto parts
-![Impreza-GTAuto1](https://github.com/user-attachments/assets/8cabf5d4-46b7-48cf-af44-17b2ffbc45d0)
-![Impreza-GTAuto2](https://github.com/user-attachments/assets/9e7b5f9b-9fb5-4f0d-b040-34e35a792e6b)
-![Impreza-GTAuto3](https://github.com/user-attachments/assets/a691b61e-3faa-4646-b366-06dd169df949)
+![Impreza-GTAuto1](https://github.com/user-attachments/assets/79712113-9f22-4831-940c-a213ae2a46cf)
+![Impreza-GTAuto2](https://github.com/user-attachments/assets/e6483c14-e4a9-48be-b4ae-d428db846197)
+![Impreza-GTAuto3](https://github.com/user-attachments/assets/7a563d56-4299-474f-bc26-f861f902c6fe)
 
 - Standard Rim Size
 - Wide Offset
@@ -10,8 +10,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![Impreza-TuningPage1](https://github.com/user-attachments/assets/90c4eec2-9b44-4f84-bf8c-0e21dac9fa30)
-![Impreza-TuningPage2](https://github.com/user-attachments/assets/e52a41ea-a8be-48c3-ab3a-d6e045909ae6)
+![Impreza-TuningPage1](https://github.com/user-attachments/assets/a99f1041-78cb-44fc-8914-23afcd9b6ad3)
+![Impreza-TuningPage2](https://github.com/user-attachments/assets/48a0663d-a4ba-40aa-b13d-e147b1b04575)
 
 - Sports: Hard front tyres
 - Sports: Medium rear tyres
@@ -24,7 +24,7 @@
 - **240** Rear Downforce
 - Full Control Computer
   - 100% Output
-- **185**kg Ballast w/ **28** Positioning
+- **185**kg Ballast w/ **26** Positioning
 - Power Restrictor
   - **97**% Output
 - Fully Customizable: Manual Transmission
