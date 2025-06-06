@@ -12,8 +12,8 @@
 - Controller Steering Sensitivity **0**
 
 ## Required GT Auto parts
-![Sierra-GTAuto1](https://github.com/user-attachments/assets/bd6ded8d-7466-4cd3-ba7d-3a8ecb15d897)
-![Sierra-GTAuto2](https://github.com/user-attachments/assets/c606ade8-dd9a-44f7-9b6c-8a6ddcbcce6d)
+![Sierra-GTAuto1](https://github.com/user-attachments/assets/2d251a2d-3616-4d8f-9224-40aab9ffc10d)
+![Sierra-GTAuto2](https://github.com/user-attachments/assets/133040b9-c8c8-4e25-8ca0-c15d1ebf167c)
 
 - K24A-Civic Engine Swap
 - Do Not Install Wide Body
@@ -22,8 +22,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![Sierra-TuningPage1](https://github.com/user-attachments/assets/9acfe013-c71b-4091-9cdb-d945ff24300c)
-![Sierra-TuningPage2](https://github.com/user-attachments/assets/ae4ef0a9-2a9d-415c-a61d-ced883a49685)
+![Sierra-TuningPage1](https://github.com/user-attachments/assets/6e15ac1a-6b83-4da1-8f2c-b8be74b0831e)
+![Sierra-TuningPage2](https://github.com/user-attachments/assets/ec2ecbd8-d6d0-4577-a64d-804903a310c8)
 
 - Sports: Medium front tyres
 - Sports: Soft rear tyres
@@ -58,8 +58,6 @@
 - Racing Muffler
 - Racing Clutch & Flywheel
 - Carbon Propeller Shaft
-- Racing Brake System (Drilled, Slotted, or Carbon Fiber from the Extreme section of the tuning shop)
-- Racing Brake Pads
 - Weight Reduction Stage 1
 - Weight Reduction Stage 2
 - Weight Reduction Stage 3
