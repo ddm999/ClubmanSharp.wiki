@@ -10,8 +10,8 @@
 - Controller Steering Sensitivity **0**
 
 ## Required GT Auto parts
-![Jimny-GTAuto1](https://github.com/user-attachments/assets/ffaa4d2e-a156-44af-b71c-c998d1d49685)
-![Jimny-GTAuto2](https://github.com/user-attachments/assets/12df89f4-93d7-408c-8c3c-dcf063057d51)
+![Jimny-GTAuto1](https://github.com/user-attachments/assets/b22848bb-471e-4b4f-9ae6-7d41018e46d7)
+![Jimny-GTAuto2](https://github.com/user-attachments/assets/54d7a4f4-48c9-46ca-a4a2-8941054fb048)
 
 - K14C-Swift Engine Swap
 - Wide Body
@@ -21,8 +21,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![Jimny-TuningPage1](https://github.com/user-attachments/assets/1fa8c04e-e155-45cc-a326-252b462691e7)
-![Jimny-TuningPage2](https://github.com/user-attachments/assets/f0002499-7192-46e5-8d49-a26fbbbd866f)
+![Jimny-TuningPage1](https://github.com/user-attachments/assets/901a783a-98ee-4607-9919-2480035afe3e)
+![Jimny-TuningPage2](https://github.com/user-attachments/assets/187d6156-add2-49aa-8687-cd2245c4c8d2)
 
 - Sports: Medium front tyres
 - Sports: Soft rear tyres
