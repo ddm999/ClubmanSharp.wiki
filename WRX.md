@@ -5,8 +5,6 @@
 ![WRX-GTAuto4](https://github.com/user-attachments/assets/6df5c27a-fe40-4414-997b-041b0baffd9a)
 ![WRX-GTAuto5](https://github.com/user-attachments/assets/b43ca9c0-6be7-4d42-af24-6c9c33718acf)
 ![WRX-GTAuto6](https://github.com/user-attachments/assets/e682e953-3c6c-464e-b821-09f8f735b563)
-![WRX-TuningPage1](https://github.com/user-attachments/assets/8a3a5f18-c65a-4066-9e43-1b9ffdad392f)
-![WRX-TuningPage2](https://github.com/user-attachments/assets/d3baf3a5-67f2-4403-afda-e6c418a4ecd3)
 
 - Non-Standard Rim Size
 - Wide Offset
@@ -18,8 +16,8 @@
 - Any Roll Cage
 
 ## Tuning options
-![WRX-TuningPage1](https://github.com/user-attachments/assets/97c676c8-2ebb-4421-8e25-32b67011eef3)
-![WRX-TuningPage2](https://github.com/user-attachments/assets/d5530653-a288-440c-a026-d937325f60bd)
+![WRX-TuningPage1](https://github.com/user-attachments/assets/8a3a5f18-c65a-4066-9e43-1b9ffdad392f)
+![WRX-TuningPage2](https://github.com/user-attachments/assets/d3baf3a5-67f2-4403-afda-e6c418a4ecd3)
 
 - Sports: Hard front tyres
 - Sports: Soft rear tyres
