@@ -1,3 +1,6 @@
+### Update for GT7 1.59+
+Tunes have been updated for 1.59+.
+
 ## Info
 Developed with tunes and tips provided by [Photon-Phoenix](https://github.com/Photon-Phoenix)<br>
 Using the GT7 SimInterface found & documented by [Nenkai](https://github.com/Nenkai)<br>
@@ -68,12 +71,14 @@ This tool can be used to hide the emulated controller from all applications exce
 
 ## Supported tunes
 Only the specific parts and tuning setup listed are definitely supported!<br>
-Click on the car's name to view the setup required.
+Click on the car's name to view the setup required. Cars are listed from fastest to slowest.
 - [[Suzuki Jimny Sierra JC '18|JimnySierra]] (expected race time ~6:16-6:20)
   - (available from Brand Central - **Collector Level 50 required**)
     - Depending on the grid of opponents, this tune may require adjusting the throttle slider in the settings tab to keep Clean Race Bonus. Most lineups will cause the Sierra to collide into P5 near the end of the race, possibly losing CRB.
 - [[Suzuki Jimny XC '18|JimnyXC]] (expected race time ~6:29-6:32)
   - (available from Brand Central - **Collector Level 50 required**)
+- [[Mitsubishi Lancer Evolution III GSR '95|Evo-III]] (expected race times ~6:33)
+  - Race times are inconsistent with this vehicle. 6:28-6:35 is common but overall slower than the Jimny XC while being faster than the Impreza.
 - [[Subaru Impreza Coupe WRX Type R STi Ver.VI '99|Impreza]] (expected race time ~6:36-6:38)
   - (only available from Used Car Dealership)
 - [[Subaru WRX STI Type S '14|WRX]] (expected race time ~6:42-6:44)
