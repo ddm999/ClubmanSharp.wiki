@@ -16,11 +16,7 @@ Check your event.
 ClubmanSharp uses the Tokyo Expressway Clubman Cup **Plus** event, _not_ the Japanese Clubman Cup 550 event.
 
 # My lap times are much slower than the expected times listed on the wiki homepage!
-Verify every single part of your tune against those listed.
-
-- [[Lancer Evolution IV GSR '96|Evo-IV-'96]] (expected laps 1m14s to 1m21s)
-- [[Mitsubishi GTO Twin Turbo '91|GTO]] (expected laps 1m16s to 1m24s)
-- [[Subaru WRX STI Type S '14|WRX]] (expected laps 1m16s to 1m24s)
+Verify every single part of your tune against those listed on the front page or side bar.
 
 Also check your controls and assists are correct:
 You must set Pedal Controls to R2/L2, Steering to Left Stick, and Nitrous to R3 button.
