@@ -1,3 +1,8 @@
+## Trouble logging into PSN Network or pairing with PlayStation System
+The patched version of Remote Play sometimes has issues logging into the PlayStation Network or pairing with new PlayStation consoles. To work around this, uninstall Remote Play and reinstall the latest version. Log into the PlayStation Network and start a Remote Play session on your PlayStation Console.
+
+Afterwards, exit Remote Play and run the Remote Play patch again from ClubmanSharp's start menu.
+
 ## Failed to start Simulator Interface client ... Could not parse IP Address.
 **Make sure you've entered your PlayStation's IP address correctly.**<br>
 At the top of the [FAQ](https://github.com/ddm999/ClubmanSharp/wiki/FAQ) is a guide to finding it, if you don't know what it is.<br>
