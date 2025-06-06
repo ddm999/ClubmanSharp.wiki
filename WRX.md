@@ -1,10 +1,12 @@
 ## Required GT Auto parts
-![WRX-GTAuto1](https://github.com/user-attachments/assets/e3ea49de-77c9-4bcb-a739-5be030a25b6d)
-![WRX-GTAuto2](https://github.com/user-attachments/assets/bde781b8-01fb-4931-b2d2-77efc3759f37)
-![WRX-GTAuto3](https://github.com/user-attachments/assets/ea480d68-87c3-496d-a453-f95cdab50530)
-![WRX-GTAuto4](https://github.com/user-attachments/assets/e613f3ce-1f60-4e95-af97-ebaa750608c3)
-![WRX-GTAuto5](https://github.com/user-attachments/assets/6f864c1d-62b7-4df3-a6a4-84fdc0607a76)
-![WRX-GTAuto6](https://github.com/user-attachments/assets/526e2085-a65a-4aae-91a6-8fdec91dba39)
+![WRX-GTAuto1](https://github.com/user-attachments/assets/687e8c53-4393-4d4b-b5d5-76d033f958f5)
+![WRX-GTAuto2](https://github.com/user-attachments/assets/b97eb161-0f7a-482c-8909-5cab74848714)
+![WRX-GTAuto3](https://github.com/user-attachments/assets/7dc2c227-5e8b-4202-99a0-8535a3b2c1fa)
+![WRX-GTAuto4](https://github.com/user-attachments/assets/6df5c27a-fe40-4414-997b-041b0baffd9a)
+![WRX-GTAuto5](https://github.com/user-attachments/assets/b43ca9c0-6be7-4d42-af24-6c9c33718acf)
+![WRX-GTAuto6](https://github.com/user-attachments/assets/e682e953-3c6c-464e-b821-09f8f735b563)
+![WRX-TuningPage1](https://github.com/user-attachments/assets/8a3a5f18-c65a-4066-9e43-1b9ffdad392f)
+![WRX-TuningPage2](https://github.com/user-attachments/assets/d3baf3a5-67f2-4403-afda-e6c418a4ecd3)
 
 - Non-Standard Rim Size
 - Wide Offset
@@ -27,10 +29,10 @@
 - Torque-Vectoring Center Differential
   - 50:50 Torque Distribution
 - 0 Front Downforce
-- **334** Rear Downforce
+- **339** Rear Downforce
 - Full Control Computer
   - **90**% Output
-- **144**kg Ballast w/ **-44** Positioning
+- **190**kg Ballast w/ **-34** Positioning
 - Close-Ratio: Low Transmission
 - Nitrous
   - 70% Output
