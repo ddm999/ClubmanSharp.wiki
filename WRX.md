@@ -17,7 +17,7 @@
 
 ## Tuning options
 ![WRX-TuningPage1](https://github.com/user-attachments/assets/8a3a5f18-c65a-4066-9e43-1b9ffdad392f)
-![WRX-TuningPage2](https://github.com/user-attachments/assets/d3baf3a5-67f2-4403-afda-e6c418a4ecd3)
+![WRX-TuningPage2](https://github.com/user-attachments/assets/72e2923d-f78b-47bb-892a-e16ee7b76b7f)
 
 - Sports: Hard front tyres
 - Sports: Soft rear tyres
@@ -41,7 +41,7 @@
 - Racing Air Filter
 - **Sports** Muffler
 - Racing Exhaust Manifold
-- **Normal** Clutch & Flywheel
+- Racing Clutch & Flywheel
 - Bore Up
 - Stroke Up
 - Engine Balance Tuning
