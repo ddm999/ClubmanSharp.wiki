@@ -26,12 +26,11 @@ You can manually patch by installing the latest version of Remote Play and then 
 [Zip with patch files to overwrite those in the installation directory](https://gt-mod.site/PS_Remote_Play_v550_patch.zip)
 
 ### Remote Play alternative
-**If you have issues using Remote Play, you can [try using Chiaki instead](https://sr.ht/~thestr4ng3r/chiaki/#installing).**<br>
-Chiaki is an open-source alternative to the official Remote Play client.<br>
-However, support for installing and setting up Chiaki will not be provided here.<br>
+**If you have issues using Remote Play, you can [try using Chiaki-ng instead](https://github.com/streetpea/chiaki-ng/releases/tag/v1.9.9).**<br>
+Chiaki-ng is an open-source alternative to the official Remote Play client<br>
+Installation files for Windows are labeled MSYS2-installer.exe. Both arm64 and x86-64 packages are available.<br>
+Support for installing and setting up Chiaki-ng will not be provided here, however, [there is an official setup guide](https://streetpea.github.io/chiaki-ng/).<br>
 <br>
-There's also [an alternate to Chiaki still receiving new features: chiaki-ng](https://streetpea.github.io/chiaki-ng/).<br>
-As with Chiaki, this isn't used by us so we can't provide any support for it.
 
 ## Usage guide
 **ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/ViGEm/ViGEmBus/releases)**
