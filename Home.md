@@ -1,3 +1,5 @@
+## [Latest ClubmanSharp Release](https://github.com/ddm999/ClubmanSharp/releases/latest)
+
 ### Update for GT7 1.59+
 Tunes have been updated for 1.59+.
 
