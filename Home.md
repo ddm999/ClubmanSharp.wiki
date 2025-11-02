@@ -35,7 +35,7 @@ Support for installing and setting up Chiaki-ng will not be provided here, howev
 <br>
 
 ## Usage guide
-**ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/ViGEm/ViGEmBus/releases)**
+**ClubmanSharp requires [the latest ViGEmBus, available by clicking here.](https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe)**
 
 ClubmanSharp uses the Tokyo Expressway Clubman Cup **Plus** event, _not_ the Japanese Clubman Cup 550 event.<br>
 
